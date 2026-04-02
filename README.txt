@@ -16,6 +16,3 @@ This package contains the upgraded portfolio website with:
 
 ## Local preview
 Open index.html in a browser.
-
-## Deployment
-Upload the contents of this folder to your GitHub Pages repository.
